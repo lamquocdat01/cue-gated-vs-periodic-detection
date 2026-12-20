@@ -1,0 +1,14 @@
+{
+ "threshold_px_1024": 0.6098054987937361,
+ "n": 17,
+ "agreement_proxy_vs_orb": 0.8235294117647058,
+ "kappa": 0.6433566433566433,
+ "orb_counts": {
+  "moving": 9,
+  "hovering": 8
+ },
+ "proxy_counts": {
+  "moving": 10,
+  "hovering": 7
+ }
+}

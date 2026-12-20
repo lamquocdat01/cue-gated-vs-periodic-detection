@@ -1,0 +1,18 @@
+# Minimal environment for the number generators (code/p8/p8_numbers.py, code/p9/p9_numbers.py, code/p11/p11_numbers.py,
+# code/p12/p12_energy_analyze.py) on the released results.
+# Python 3.11.9. Versions pinned as in requirements-lock.txt (full environment of the experiments).
+numpy==2.4.6
+pandas==3.0.6
+pyarrow==25.0.1
+matplotlib==3.11.2
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.66.0
+kiwisolver==1.5.1
+packaging==26.3
+pillow==12.3.0
+pyparsing==3.3.3
+python-dateutil==2.9.0.post0
+six==1.17.0
+tzdata==2026.4
+scipy==1.17.1

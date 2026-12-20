@@ -1,0 +1,45 @@
+{
+ "rest": {
+  "VDD_IN": {
+   "E_J": 673.250793610006,
+   "P_mean_W": 5.6101799733333335,
+   "P_sd_W": 0.05243156996756007
+  },
+  "VDD_CPU_GPU_CV": {
+   "E_J": 71.95592783989325,
+   "P_mean_W": 0.5996069333333335,
+   "P_sd_W": 0.03548982919916352
+  },
+  "VDD_SOC": {
+   "E_J": 277.1952581968761,
+   "P_mean_W": 2.3098604,
+   "P_sd_W": 0.013241336847059242
+  },
+  "n_samples": 2400,
+  "sample_hz": 19.99913145803669,
+  "update_hz_VDD_IN": 0.308319943311399
+ },
+ "info": {
+  "model": "NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super",
+  "l4t": "# R36 (release), REVISION: 5.0, GCID: 43688277, BOARD: generic, EABI: aarch64, DATE: Fri Jan 16 03:50:45 UTC 2026",
+  "l4t_core": "36.5.0-20260115194252",
+  "jetpack": "",
+  "nvpmodel": "NV Power Mode: 15W\n0",
+  "kernel": "5.15.185-tegra",
+  "python": "3.10.12",
+  "tensorrt": "10.3.0",
+  "opencv": "4.13.0",
+  "numpy": "1.26.4",
+  "gpu_governor": "nvhost_podgov",
+  "gpu_freq_range": "306000000 612000000",
+  "cpu_governor": "schedutil",
+  "cpu_max": "1497600",
+  "fan": "118",
+  "torch": "not installed"
+ },
+ "t": "2026-12-18T13:52:25+07:00",
+ "schedules": "schedules_a1.json",
+ "ram": true,
+ "n_frames": 943,
+ "schedules_sha256": "980948c8c74df41cb77ab4006e6443d5a471c73a6655147207ad0d57b1b77ab9"
+}

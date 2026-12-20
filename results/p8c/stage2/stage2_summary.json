@@ -1,0 +1,109 @@
+{
+ "label": "PREREG v2 stage 2 (VisDrone TRAIN only; no test-dev file opened)",
+ "timing": {
+  "yolo26s_1024": {
+   "median_ms": 109.69640000257641,
+   "n_seq": 56,
+   "n_frames": 24201,
+   "source": "median per-frame time of the VisDrone TRAIN dump (p2_dump, OpenVINO GPU, this machine)",
+   "weights_sha256_ir": "a2b1bc37fe520a8d0d24651851ec34593b207272cb02e7b3158e3a2839bb0609"
+  },
+  "yolo26n_640": {
+   "median_ms": 28.222199995070696,
+   "n_seq": 56,
+   "n_frames": 24201,
+   "source": "median per-frame time of the VisDrone TRAIN dump (p2_dump, OpenVINO GPU, this machine)",
+   "weights_sha256_ir": "26145d693fae4ca629b36e6f3023cc4782b3865ee293cf975f2c871df68b6a25"
+  }
+ },
+ "c_fast": 0.25727553497113714,
+ "deadlines_primary": {
+  "main": [
+   10
+  ],
+  "fast": [
+   3,
+   5,
+   10
+  ]
+ },
+ "a_max": {
+  "main": 0.3038689814118826,
+  "fast": 1.0
+ },
+ "budgets_sustainable": {
+  "main": [
+   0.1,
+   0.15,
+   0.25
+  ],
+  "fast": [
+   0.1,
+   0.15,
+   0.25
+  ]
+ },
+ "cue_t_ms": {
+  "border_band": 7.07499999407446,
+  "orb_lite_diff": 13.553499993577134,
+  "raw_diff": 6.6972999993595295,
+  "tiny_det": 11.14975000382401
+ },
+ "cue_cost": {
+  "main": {
+   "border_band": 0.10324976046227803,
+   "orb_lite_diff": 0.1939030328263586,
+   "raw_diff": 0.09535124760018002,
+   "tiny_det": 0.1562717901340493
+  },
+  "fast": {
+   "border_band": 0.3287364436839236,
+   "orb_lite_diff": 0.6328188162626442,
+   "raw_diff": 0.311749487800716,
+   "tiny_det": 0.522316906288949
+  }
+ },
+ "cues_excluded_c_ge_1": {
+  "main": [],
+  "fast": []
+ },
+ "bench_shapes": [
+  "(1071, 1904, 3)",
+  "(1080, 1920, 3)",
+  "(1512, 2688, 3)",
+  "(1530, 2720, 3)",
+  "(756, 1344, 3)",
+  "(765, 1360, 3)"
+ ],
+ "sigma_eff": {
+  "train_median": 0.5096844224956967,
+  "train_p75": 0.9314834892962938,
+  "prior_uavdt": 1.108797974174954,
+  "used": 1.108797974174954,
+  "n_min": 4212,
+  "n_cells": 111
+ },
+ "recall_fit": {
+  "yolo26s_1024": {
+   "r_onset": 0.7662932790224033,
+   "r_frame_mean": 0.7939264903630658,
+   "n_events": 1964,
+   "kappa_1_3": [
+    3.9442981918410345,
+    3.7984643814422125,
+    3.719619956912259
+   ]
+  },
+  "yolo26n_640": {
+   "r_onset": 0.5295315682281059,
+   "r_frame_mean": 0.6040732855221873,
+   "n_events": 1964,
+   "kappa_1_3": [
+    2.1312207815137416,
+    2.080048995277201,
+    2.0507903109760313
+   ]
+  }
+ },
+ "seconds": 71.44424486160278
+}

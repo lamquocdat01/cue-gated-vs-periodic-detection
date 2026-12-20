@@ -1,0 +1,100 @@
+{
+ "label": "POST HOC (analysis after the UAVDT TEST split was opened; not a confirmatory test)",
+ "strata": [
+  {
+   "ego": "hovering",
+   "M_bin": "1-5",
+   "n_events_train": 7,
+   "n_seq_train": 2,
+   "n_events_test": 6,
+   "n_seq_test": 1,
+   "in_confirmatory_family": false,
+   "passes_size_rule_train": false
+  },
+  {
+   "ego": "hovering",
+   "M_bin": "6-20",
+   "n_events_train": 215,
+   "n_seq_train": 15,
+   "n_events_test": 121,
+   "n_seq_test": 8,
+   "in_confirmatory_family": true,
+   "passes_size_rule_train": true
+  },
+  {
+   "ego": "hovering",
+   "M_bin": ">20",
+   "n_events_train": 310,
+   "n_seq_train": 12,
+   "n_events_test": 332,
+   "n_seq_test": 9,
+   "in_confirmatory_family": true,
+   "passes_size_rule_train": true
+  },
+  {
+   "ego": "moving",
+   "M_bin": "1-5",
+   "n_events_train": 19,
+   "n_seq_train": 3,
+   "n_events_test": 29,
+   "n_seq_test": 3,
+   "in_confirmatory_family": false,
+   "passes_size_rule_train": false
+  },
+  {
+   "ego": "moving",
+   "M_bin": "6-20",
+   "n_events_train": 167,
+   "n_seq_train": 10,
+   "n_events_test": 221,
+   "n_seq_test": 7,
+   "in_confirmatory_family": true,
+   "passes_size_rule_train": true
+  },
+  {
+   "ego": "moving",
+   "M_bin": ">20",
+   "n_events_train": 7,
+   "n_seq_train": 2,
+   "n_events_test": 28,
+   "n_seq_test": 3,
+   "in_confirmatory_family": false,
+   "passes_size_rule_train": false
+  }
+ ],
+ "cells_columns": [
+  "id",
+  "group",
+  "hypothesis",
+  "comparison",
+  "kpi",
+  "eps",
+  "ego",
+  "M_bin",
+  "cue",
+  "r_level",
+  "sign_pred",
+  "pred_value",
+  "pred_a_G",
+  "pred_a_P_iso",
+  "obs_value",
+  "lo",
+  "hi",
+  "obs_sign",
+  "gate_cheaper",
+  "miss_G",
+  "a_G",
+  "a_P_matched",
+  "a_P_iso",
+  "verdict",
+  "verdict_vi",
+  "p_boot",
+  "p_holm",
+  "sig_holm",
+  "n_events_test",
+  "n_seq_test",
+  "size_rule_test",
+  "n_events_train",
+  "n_seq_train"
+ ]
+}

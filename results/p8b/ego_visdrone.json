@@ -1,0 +1,134 @@
+{
+ "orb_reference": {
+  "method": "frozen v1 ORB shift (p0_egomotion.process_seq), rescaled to 1024 px width; frozen v1 UAVDT threshold",
+  "threshold_px_1024": 0.6098054987937361,
+  "sensitivity_visdrone_gmm": {
+   "mu_px": [
+    0.08461780662315012,
+    1.3321942832815676
+   ],
+   "sd_log10": [
+    0.24979733349727806,
+    0.3271548644665724
+   ],
+   "weight": [
+    0.31068885632019433,
+    0.689311143679806
+   ],
+   "threshold_px": 0.2566237512390263,
+   "ashman_D": 4.112952016114812,
+   "bimodal": true
+  },
+  "sensitivity_visdrone_largest_gap": {
+   "lo": 2.135467785747111,
+   "hi": 3.0743933926109506,
+   "gap_log10": 0.15826641375203176,
+   "threshold_px": 2.562277902694096,
+   "n_below": 48,
+   "n_above": 8
+  }
+ },
+ "proxy": {
+  "definition": "mean over frame pairs of the 25th percentile of |centre displacement| of objects present in both frames (>= 5 objects), rescaled to 1024 px width",
+  "threshold_px_1024": 0.7384547640902845,
+  "n_train_candidates_tied": 1,
+  "best_balanced_train": 0.8023715415019763
+ },
+ "check": {
+  "train": {
+   "n": 56,
+   "n_orb_hovering": 23,
+   "agreement": 0.8214285714285714,
+   "balanced": 0.8023715415019763,
+   "kappa": 0.6211096075778078,
+   "spearman_proxy_vs_orb": 0.6539986329460015,
+   "disagree": [
+    {
+     "seq": "uav0000218_00001_v",
+     "proxy_px": 2.89937950039431,
+     "shift_1024": 0.12508735202607654
+    },
+    {
+     "seq": "uav0000264_02760_v",
+     "proxy_px": 0.7072842269692315,
+     "shift_1024": 0.866976120892693
+    },
+    {
+     "seq": "uav0000270_00001_v",
+     "proxy_px": 0.8203707079827813,
+     "shift_1024": 0.11416178791462875
+    },
+    {
+     "seq": "uav0000281_00460_v",
+     "proxy_px": 6.300279987107823,
+     "shift_1024": 0.42594547432009916
+    },
+    {
+     "seq": "uav0000300_00000_v",
+     "proxy_px": 0.6295584415064939,
+     "shift_1024": 1.4363122507303703
+    },
+    {
+     "seq": "uav0000307_00000_v",
+     "proxy_px": 1.4491441199662467,
+     "shift_1024": 0.08812712821639887
+    },
+    {
+     "seq": "uav0000308_00000_v",
+     "proxy_px": 0.5575135054380959,
+     "shift_1024": 0.9432523070263261
+    },
+    {
+     "seq": "uav0000308_01380_v",
+     "proxy_px": 1.1138665483150079,
+     "shift_1024": 0.08298511665408351
+    },
+    {
+     "seq": "uav0000316_01288_v",
+     "proxy_px": 2.108906120572501,
+     "shift_1024": 0.0855805284836713
+    },
+    {
+     "seq": "uav0000363_00001_v",
+     "proxy_px": 0.9245753021395633,
+     "shift_1024": 0.3988556634812128
+    }
+   ]
+  },
+  "val": {
+   "n": 7,
+   "n_orb_hovering": 4,
+   "agreement": 0.7142857142857143,
+   "balanced": 0.75,
+   "kappa": 0.4615384615384616,
+   "spearman_proxy_vs_orb": 0.0,
+   "disagree": [
+    {
+     "seq": "uav0000305_00000_v",
+     "proxy_px": 5.285430721085642,
+     "shift_1024": 0.18686967737534466
+    },
+    {
+     "seq": "uav0000339_00001_v",
+     "proxy_px": 2.172268871882611,
+     "shift_1024": 0.42755303262662486
+    }
+   ]
+  },
+  "uavdt_post_hoc": {
+   "n": 49,
+   "spearman_proxy_vs_orb": 0.3811224489795918,
+   "agreement_at_visdrone_proxy_thr": 0.5714285714285714,
+   "balanced": 0.5681003584229392,
+   "kappa": 0.1287044877222691
+  }
+ },
+ "n_by_split_ego": {
+  "test-dev|hovering": 7,
+  "test-dev|moving": 10,
+  "train|hovering": 19,
+  "train|moving": 37,
+  "val|hovering": 2,
+  "val|moving": 5
+ }
+}

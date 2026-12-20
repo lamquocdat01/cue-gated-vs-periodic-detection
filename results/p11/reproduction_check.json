@@ -1,0 +1,10 @@
+{
+ "n_ref": 84,
+ "n_p11": 84,
+ "n_matched": 84,
+ "only_ref": [],
+ "only_p11": [],
+ "max_abs_diff": 8.326672684688674e-17,
+ "max_abs_diff_L10_testable": 8.326672684688674e-17,
+ "passed": true
+}

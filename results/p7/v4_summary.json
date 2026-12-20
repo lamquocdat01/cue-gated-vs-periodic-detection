@@ -1,0 +1,60 @@
+{
+ "label": "POST HOC (analysis after the UAVDT TEST split was opened; not a confirmatory test)",
+ "frozen": {
+  "mae_delta": 0.1627501709938533,
+  "sign_agree": 0.9166666666666666,
+  "n_pred_gate_win": 2,
+  "mae_miss_P": 0.15855165216568126,
+  "mae_miss_G": 0.29341330284315537,
+  "mae_ddelta_H8": 0.06203623137439666,
+  "sign_agree_H8": 0.9166666666666666
+ },
+ "const": {
+  "mae_delta": 0.16274826880717289,
+  "sign_agree": 0.9166666666666666,
+  "n_pred_gate_win": 2,
+  "mae_miss_P": 0.15855070952020714,
+  "mae_miss_G": 0.29341330284315537,
+  "mae_ddelta_H8": 0.062036355320876264,
+  "sign_agree_H8": 0.9166666666666666,
+  "mae_floor_iso": 0.15233629760529335,
+  "n_eps_attainable_pred": 24,
+  "n_iso": 24
+ },
+ "age": {
+  "mae_delta": 0.17454595511277068,
+  "sign_agree": 0.9166666666666666,
+  "n_pred_gate_win": 2,
+  "mae_miss_P": 0.12729643094016435,
+  "mae_miss_G": 0.25550559083761953,
+  "mae_ddelta_H8": 0.04087598154438918,
+  "sign_agree_H8": 0.9583333333333334,
+  "mae_floor_iso": 0.1501566974071146,
+  "n_eps_attainable_pred": 24,
+  "n_iso": 24
+ },
+ "dep": {
+  "mae_delta": 0.1619516394573406,
+  "sign_agree": 0.9166666666666666,
+  "n_pred_gate_win": 2,
+  "mae_miss_P": 0.15592771484362014,
+  "mae_miss_G": 0.2906351832767213,
+  "mae_ddelta_H8": 0.062346725829866355,
+  "sign_agree_H8": 0.9583333333333334,
+  "mae_floor_iso": 0.14975890740349818,
+  "n_eps_attainable_pred": 24,
+  "n_iso": 24
+ },
+ "full": {
+  "mae_delta": 0.1771546362625053,
+  "sign_agree": 0.9166666666666666,
+  "n_pred_gate_win": 2,
+  "mae_miss_P": 0.13802166149235615,
+  "mae_miss_G": 0.23322567299448668,
+  "mae_ddelta_H8": 0.04278964640155978,
+  "sign_agree_H8": 0.9166666666666666,
+  "mae_floor_iso": 0.14015736650743982,
+  "n_eps_attainable_pred": 0,
+  "n_iso": 24
+ }
+}

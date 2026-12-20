@@ -1,0 +1,193 @@
+{
+ "det_dir": "$THS_DATASETS/VisDrone2019-DET/VisDrone2019-DET-train/images",
+ "n_det_images": 6471,
+ "max_hamming": 6,
+ "n_test_seq": 17,
+ "n_with_frames": 17,
+ "share_seq_near_dup": 0.11764705882352941,
+ "share_seq_name_match": 0.0,
+ "rows": [
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000009_03358_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 16,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000073_00600_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 18,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000073_04464_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 16,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000077_00720_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 16,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000088_00290_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 16,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000119_02301_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 14,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000120_04775_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 14,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000161_00000_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 16,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000188_00000_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 16,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000201_00000_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 0,
+   "n_near": 1,
+   "near": [
+    [
+     "0000001.jpg",
+     "0000201_00000_d_0000171.jpg",
+     0
+    ]
+   ]
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000249_00001_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 16,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000249_02688_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 14,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000297_00000_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 0,
+   "n_near": 1,
+   "near": [
+    [
+     "0000001.jpg",
+     "0000297_00001_d_0000057.jpg",
+     0
+    ]
+   ]
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000297_02761_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 16,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000306_00230_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 14,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000355_00001_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 16,
+   "n_near": 0,
+   "near": []
+  },
+  {
+   "dataset": "visdrone",
+   "seq": "uav0000370_00001_v",
+   "split": "test-dev",
+   "status": "OK",
+   "name_match": false,
+   "min_hamming": 10,
+   "n_near": 0,
+   "near": []
+  }
+ ]
+}

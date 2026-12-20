@@ -1,0 +1,35 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+tests/fixtures/
+# never commit data, frames, dumps or weights
+data/
+models/
+*.zip
+*.rar
+*.7z
+*.pt
+*.onnx
+*.bin
+*.parquet
+*.jpg
+*.mp4
+results/p2/dumps/
+results/p2/hits/
+*.bak
+# released derived tables (VisDrone, v2): per-frame counts, per-event tables, ego-motion statistics (no boxes)
+!results/p8b/p0/frames_visdrone.parquet
+!results/p8b/p0/events_E*_visdrone.parquet
+!results/p8b/p0/egomotion_*_visdrone_trainval.parquet
+!results/p8c/stage3/egomotion_samples_testdev.parquet
+# never released: box-level / per-object annotation copies and detector-hit caches
+results/p8b/p0/rows_*.parquet
+results/p8b/p0/tracks_*.parquet
+results/p8c/cache/
+results/p7/cache/*
+!results/p7/cache/thetas.json
+# outputs of the number generators (regenerate with code/p8/p8_numbers.py, code/p9/p9_numbers.py)
+paper/v2/
+paper/v3/
+paper/v4/

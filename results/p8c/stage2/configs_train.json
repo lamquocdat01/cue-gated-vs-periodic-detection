@@ -1,0 +1,2654 @@
+{
+ "cfgs": [
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.0
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.0202404583229354
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.0408905927989933
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.061958695461277
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.0834532261774397
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.105382816046734
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.127756270865817
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.1505825746647058
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.1738708933143025
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.1976305782069376
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.2218711700114082
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.2466024025040203
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.2718342064771742
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.297576713727059
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.323840261122063
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.3506353947535281
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.3779728741705184
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.4058636767003023
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.4343190018562835
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.46335027583515
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.4929691561050473
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.5231875360866196
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.5540175499287956
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.5854715773812396
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.6175622487654233
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.6503024500463135
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.683705328006714
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.7177842955263383
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.7525530369677322
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.7880255136712115
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.8242159695610187
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.861138936864952
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.8988092419497593
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.9372420112746478
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 1.9764526774652922
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.0164569855107826
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.0572709990860054
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.0989111070019892
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.1413940297868095
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.1847368263996922
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.2289569010810175
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.274072010340967
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.320100270089627
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.3670601629114074
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.414970545486697
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.4638506561637366
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.513720122683756
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.5645989700624607
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.616507628631053
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.6694669422400024
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.723498176628865
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.778623027965512
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.8348636315581968
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.892242570743956
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 2.9507828859569183
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.010508083980161
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.071442147384821
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.133609544160271
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.1970352375392
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.261744696021568
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.327763903601448
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.3951193702008617
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.463838142314804
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.53394781387172
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.6054765373138196
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.6784530349016413
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.752906610247443
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.828867160082026
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.906365186259722
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 3.9854318080063775
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 4.066098774415232
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 4.148398477195722
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 4.232363963680331
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 4.318028950094696
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 4.405427835096317
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 4.494595713587284
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 4.585568390806592
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 4.678382396707682
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 4.773075000626998
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 4.869684226249435
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 4.968248866876692
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 5.068808501004681
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 5.171403508216207
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 5.276075085395338
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 5.382865263269962
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 5.491816923289154
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 5.602973814842179
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 5.71638057282599
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 5.832082735568314
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 5.950126763113495
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 6.0705600558784765
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 6.193430973686361
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 6.318788855185238
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 6.446684037660043
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 6.577167877245434
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 6.710292769547769
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 6.846112170684496
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 6.984680618749378
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 7.126053755712189
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 7.270288349761678
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 7.417442318100752
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 7.5675747502030495
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 7.7207459315402325
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 7.877017367789545
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 8.036451809531327
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 8.199113277446427
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 8.365067088023608
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 8.534379879787307
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 8.70711964005624
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 8.883355732243613
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 9.0631589237099
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 9.246601414179388
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 9.433756864731881
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 9.624700427381192
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 9.819508775252343
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 10.018260133369532
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 10.22103431006733
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 10.427912729037539
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 10.63897846202483
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 10.854316262184051
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 11.074012598112747
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 11.298155688572509
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 11.526835537913096
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 11.760143972213557
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 11.998174676154871
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 12.241023230638882
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 12.488787151168712
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 12.741565927005952
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 12.99946106112045
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 13.262576110948679
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 13.531016729977095
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 13.804890710167136
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 14.084308025238952
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 14.369380874831192
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 14.660223729554598
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 14.956953376957555
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 15.259688968421953
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 15.568552067008254
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 15.883666696268984
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 16.205159390050213
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 16.53315924330105
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 16.867797963911546
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 17.20920992559979
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 17.55753222186954
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 17.912904721059885
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 18.27547012250921
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 18.645374013855907
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 19.022764929498898
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 19.40779441024142
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 19.800617064142006
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 20.20139062859719
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 20.610276033680645
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 21.027437466764553
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 21.45304243844873
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 21.887261849824316
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 22.330270061098858
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 22.78224496161042
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 23.2433680412588
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 23.713824463382558
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 24.193803139111058
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 24.683496803221537
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 25.183102091531453
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 25.69281961985732
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 26.21285406457174
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 26.74341424479089
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 27.284713206225575
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 27.83696830672943
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 28.400401303578672
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 28.975238442518396
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 29.561710548611305
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 30.16005311892515
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 30.77050641709627
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 31.393315569807122
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 32.028730665216564
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 32.6770068533824
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 33.338404448716574
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 34.013189034513985
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 34.70163156959719
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 35.40400849711948
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 36.12060185557028
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 36.851699392027285
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 37.59759467770096
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 38.35858722581758
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 39.134982611888425
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 39.92709259641317
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 40.73523525006685
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 41.5597350814208
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 42.40092316724853
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 43.25913728546921
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 44.13472205078189
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 45.028029053045074
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 45.939416998457155
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 46.86925185359438
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 47.81790699236424
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 48.78576334593319
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 49.773209555689135
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 50.78064212929979
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 51.808465599929775
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 52.85709268868039
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 53.92694447031715
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 55.01845054235186
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 56.13204919754684
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 57.268187599910746
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 58.427321964256784
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 59.609917739395044
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 60.816449795032874
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 62.04740261245813
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 63.30327047908198
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 64.58455768691934
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 65.89177873508665
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 67.22545853639828
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 68.58613262814447
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 69.97434738713575
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 71.39066024909967
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 72.8356399325184
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 74.30986666699688
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 75.8139324262531
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 77.34844116582453
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 78.91400906558546
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 80.51126477717318
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 82.14084967642236
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 83.80341812090849
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 85.49963771270427
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 87.23018956645433
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 88.9957685828759
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 90.7970837277952
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 92.63485831683171
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 94.50983030584462
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 96.42275258725776
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 98.37439329238285
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 100.36553609986133
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 102.39698055034974
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 104.46954236757352
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 106.58405378588053
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 108.74136388442314
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 110.94233892810496
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 113.18786271542822
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 115.47883693338198
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 117.81618151951315
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 120.20083503132625
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 122.63375502315984
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 125.11591843069117
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 127.64832196322335
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 130.2319825039126
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 132.8679375180963
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 135.55724546988571
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 138.30098624719085
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 141.10026159534797
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 143.95619555952405
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 146.8699349360749
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 149.84264973304076
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 152.87553363996057
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 155.9698045071967
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 159.126704834961
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 162.34750227223907
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 165.63349012581298
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 168.98598787958682
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 172.40634172442364
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 175.8959250987066
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 179.45613923984112
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 183.08841374692003
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 186.7942071547769
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 190.57500751965893
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 194.43233301675366
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 198.36773254981037
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 202.3827863731002
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 206.47910672596444
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 210.65833848020827
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 214.92215980059572
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 219.27228281871493
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 223.71045432048203
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 228.23845644756068
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 232.85810741297863
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 237.57126223122864
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 242.37981346314697
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 247.28569197586864
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 252.29086771816444
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 257.39735051147113
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 262.60719085693256
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 267.92248075877546
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 273.3453545643509
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 278.87798982117863
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 284.5226081513385
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 290.2814761435585
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 296.1569062633624
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 302.1512577816354
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 308.2669377219871
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 314.5064018272879
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 320.8721555457695
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 327.3667550370841
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 333.9928081987268
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 340.75297571323324
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 347.6499721165731
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 354.6865668881683
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 361.86558556297325
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 369.18991086606525
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 376.66248387019806
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 384.28630517678613
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 392.06443612079164
+  },
+  {
+   "policy": "periodic",
+   "cue": "periodic",
+   "S": 400.0
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.2902960526315789,
+   "fire_rate": 0.01,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.2902960526315789,
+   "fire_rate": 0.01,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.2902960526315789,
+   "fire_rate": 0.01,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.2902960526315789,
+   "fire_rate": 0.01,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.2519188596491228,
+   "fire_rate": 0.02,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.2519188596491228,
+   "fire_rate": 0.02,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.2519188596491228,
+   "fire_rate": 0.02,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.2519188596491228,
+   "fire_rate": 0.02,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.21573464912280702,
+   "fire_rate": 0.04,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.21573464912280702,
+   "fire_rate": 0.04,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.21573464912280702,
+   "fire_rate": 0.04,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.21573464912280702,
+   "fire_rate": 0.04,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.1836622807017544,
+   "fire_rate": 0.06,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.1836622807017544,
+   "fire_rate": 0.06,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.1836622807017544,
+   "fire_rate": 0.06,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.1836622807017544,
+   "fire_rate": 0.06,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.1632858187134503,
+   "fire_rate": 0.08,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.1632858187134503,
+   "fire_rate": 0.08,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.1632858187134503,
+   "fire_rate": 0.08,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.1632858187134503,
+   "fire_rate": 0.08,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.14775219298245615,
+   "fire_rate": 0.1,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.14775219298245615,
+   "fire_rate": 0.1,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.14775219298245615,
+   "fire_rate": 0.1,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.14775219298245615,
+   "fire_rate": 0.1,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.12125365497076024,
+   "fire_rate": 0.15,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.12125365497076024,
+   "fire_rate": 0.15,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.12125365497076024,
+   "fire_rate": 0.15,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.12125365497076024,
+   "fire_rate": 0.15,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.09932383040935673,
+   "fire_rate": 0.2,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.09932383040935673,
+   "fire_rate": 0.2,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.09932383040935673,
+   "fire_rate": 0.2,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.09932383040935673,
+   "fire_rate": 0.2,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.06853070175438597,
+   "fire_rate": 0.3,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.06853070175438597,
+   "fire_rate": 0.3,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.06853070175438597,
+   "fire_rate": 0.3,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "border_band",
+   "theta": 0.06853070175438597,
+   "fire_rate": 0.3,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.16957495202217643,
+   "fire_rate": 0.01,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.16957495202217643,
+   "fire_rate": 0.01,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.16957495202217643,
+   "fire_rate": 0.01,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.16957495202217643,
+   "fire_rate": 0.01,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.1493186325346142,
+   "fire_rate": 0.02,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.1493186325346142,
+   "fire_rate": 0.02,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.1493186325346142,
+   "fire_rate": 0.02,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.1493186325346142,
+   "fire_rate": 0.02,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.12820461384152457,
+   "fire_rate": 0.04,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.12820461384152457,
+   "fire_rate": 0.04,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.12820461384152457,
+   "fire_rate": 0.04,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.12820461384152457,
+   "fire_rate": 0.04,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.11418198242017857,
+   "fire_rate": 0.06,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.11418198242017857,
+   "fire_rate": 0.06,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.11418198242017857,
+   "fire_rate": 0.06,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.11418198242017857,
+   "fire_rate": 0.06,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.10338431386273755,
+   "fire_rate": 0.08,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.10338431386273755,
+   "fire_rate": 0.08,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.10338431386273755,
+   "fire_rate": 0.08,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.10338431386273755,
+   "fire_rate": 0.08,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.0953508206993786,
+   "fire_rate": 0.1,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.0953508206993786,
+   "fire_rate": 0.1,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.0953508206993786,
+   "fire_rate": 0.1,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.0953508206993786,
+   "fire_rate": 0.1,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.07894371091035442,
+   "fire_rate": 0.15,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.07894371091035442,
+   "fire_rate": 0.15,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.07894371091035442,
+   "fire_rate": 0.15,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.07894371091035442,
+   "fire_rate": 0.15,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.06435412049368659,
+   "fire_rate": 0.2,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.06435412049368659,
+   "fire_rate": 0.2,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.06435412049368659,
+   "fire_rate": 0.2,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.06435412049368659,
+   "fire_rate": 0.2,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.04402777777777778,
+   "fire_rate": 0.3,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.04402777777777778,
+   "fire_rate": 0.3,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.04402777777777778,
+   "fire_rate": 0.3,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "orb_lite_diff",
+   "theta": 0.04402777777777778,
+   "fire_rate": 0.3,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.27416666666666667,
+   "fire_rate": 0.01,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.27416666666666667,
+   "fire_rate": 0.01,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.27416666666666667,
+   "fire_rate": 0.01,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.27416666666666667,
+   "fire_rate": 0.01,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.22572916666666668,
+   "fire_rate": 0.02,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.22572916666666668,
+   "fire_rate": 0.02,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.22572916666666668,
+   "fire_rate": 0.02,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.22572916666666668,
+   "fire_rate": 0.02,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.18920138888888888,
+   "fire_rate": 0.04,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.18920138888888888,
+   "fire_rate": 0.04,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.18920138888888888,
+   "fire_rate": 0.04,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.18920138888888888,
+   "fire_rate": 0.04,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.16746527777777778,
+   "fire_rate": 0.06,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.16746527777777778,
+   "fire_rate": 0.06,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.16746527777777778,
+   "fire_rate": 0.06,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.16746527777777778,
+   "fire_rate": 0.06,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.14824652777777778,
+   "fire_rate": 0.08,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.14824652777777778,
+   "fire_rate": 0.08,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.14824652777777778,
+   "fire_rate": 0.08,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.14824652777777778,
+   "fire_rate": 0.08,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.13347222222222221,
+   "fire_rate": 0.1,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.13347222222222221,
+   "fire_rate": 0.1,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.13347222222222221,
+   "fire_rate": 0.1,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.13347222222222221,
+   "fire_rate": 0.1,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.10595486111111112,
+   "fire_rate": 0.15,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.10595486111111112,
+   "fire_rate": 0.15,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.10595486111111112,
+   "fire_rate": 0.15,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.10595486111111112,
+   "fire_rate": 0.15,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.08630208333333333,
+   "fire_rate": 0.2,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.08630208333333333,
+   "fire_rate": 0.2,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.08630208333333333,
+   "fire_rate": 0.2,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.08630208333333333,
+   "fire_rate": 0.2,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.05565972222222222,
+   "fire_rate": 0.3,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.05565972222222222,
+   "fire_rate": 0.3,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.05565972222222222,
+   "fire_rate": 0.3,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "raw_diff",
+   "theta": 0.05565972222222222,
+   "fire_rate": 0.3,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9346278309822083,
+   "fire_rate": 0.01,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9346278309822083,
+   "fire_rate": 0.01,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9346278309822083,
+   "fire_rate": 0.01,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9346278309822083,
+   "fire_rate": 0.01,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9286358952522278,
+   "fire_rate": 0.02,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9286358952522278,
+   "fire_rate": 0.02,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9286358952522278,
+   "fire_rate": 0.02,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9286358952522278,
+   "fire_rate": 0.02,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9184090495109558,
+   "fire_rate": 0.04,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9184090495109558,
+   "fire_rate": 0.04,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9184090495109558,
+   "fire_rate": 0.04,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9184090495109558,
+   "fire_rate": 0.04,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9107206463813782,
+   "fire_rate": 0.06,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9107206463813782,
+   "fire_rate": 0.06,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9107206463813782,
+   "fire_rate": 0.06,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9107206463813782,
+   "fire_rate": 0.06,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9048628807067871,
+   "fire_rate": 0.08,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9048628807067871,
+   "fire_rate": 0.08,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9048628807067871,
+   "fire_rate": 0.08,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.9048628807067871,
+   "fire_rate": 0.08,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8994244933128357,
+   "fire_rate": 0.1,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8994244933128357,
+   "fire_rate": 0.1,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8994244933128357,
+   "fire_rate": 0.1,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8994244933128357,
+   "fire_rate": 0.1,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8891781568527222,
+   "fire_rate": 0.15,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8891781568527222,
+   "fire_rate": 0.15,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8891781568527222,
+   "fire_rate": 0.15,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8891781568527222,
+   "fire_rate": 0.15,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8809119462966919,
+   "fire_rate": 0.2,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8809119462966919,
+   "fire_rate": 0.2,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8809119462966919,
+   "fire_rate": 0.2,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8809119462966919,
+   "fire_rate": 0.2,
+   "R": "inf"
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8629893064498901,
+   "fire_rate": 0.3,
+   "R": 15
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8629893064498901,
+   "fire_rate": 0.3,
+   "R": 30
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8629893064498901,
+   "fire_rate": 0.3,
+   "R": 60
+  },
+  {
+   "policy": "gate",
+   "cue": "tiny_det",
+   "theta": 0.8629893064498901,
+   "fire_rate": 0.3,
+   "R": "inf"
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 1,
+   "R": 15
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 1,
+   "R": 30
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 1,
+   "R": 60
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 1,
+   "R": "inf"
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 2,
+   "R": 15
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 2,
+   "R": 30
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 2,
+   "R": 60
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 2,
+   "R": "inf"
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 3,
+   "R": 15
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 3,
+   "R": 30
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 3,
+   "R": 60
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 3,
+   "R": "inf"
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 5,
+   "R": 15
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 5,
+   "R": 30
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 5,
+   "R": 60
+  },
+  {
+   "policy": "oracle",
+   "cue": "oracle",
+   "k": 5,
+   "R": "inf"
+  }
+ ],
+ "thetas": {
+  "border_band": [
+   0.2902960526315789,
+   0.2519188596491228,
+   0.21573464912280702,
+   0.1836622807017544,
+   0.1632858187134503,
+   0.14775219298245615,
+   0.12125365497076024,
+   0.09932383040935673,
+   0.06853070175438597
+  ],
+  "orb_lite_diff": [
+   0.16957495202217643,
+   0.1493186325346142,
+   0.12820461384152457,
+   0.11418198242017857,
+   0.10338431386273755,
+   0.0953508206993786,
+   0.07894371091035442,
+   0.06435412049368659,
+   0.04402777777777778
+  ],
+  "raw_diff": [
+   0.27416666666666667,
+   0.22572916666666668,
+   0.18920138888888888,
+   0.16746527777777778,
+   0.14824652777777778,
+   0.13347222222222221,
+   0.10595486111111112,
+   0.08630208333333333,
+   0.05565972222222222
+  ],
+  "tiny_det": [
+   0.9346278309822083,
+   0.9286358952522278,
+   0.9184090495109558,
+   0.9107206463813782,
+   0.9048628807067871,
+   0.8994244933128357,
+   0.8891781568527222,
+   0.8809119462966919,
+   0.8629893064498901
+  ]
+ }
+}

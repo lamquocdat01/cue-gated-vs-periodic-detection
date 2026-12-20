@@ -1,0 +1,16 @@
+{
+ "yolo26s_1024": {
+  "median_ms": 109.69640000257641,
+  "n_seq": 56,
+  "n_frames": 24201,
+  "source": "median per-frame time of the VisDrone TRAIN dump (p2_dump, OpenVINO GPU, this machine)",
+  "weights_sha256_ir": "a2b1bc37fe520a8d0d24651851ec34593b207272cb02e7b3158e3a2839bb0609"
+ },
+ "yolo26n_640": {
+  "median_ms": 28.222199995070696,
+  "n_seq": 56,
+  "n_frames": 24201,
+  "source": "median per-frame time of the VisDrone TRAIN dump (p2_dump, OpenVINO GPU, this machine)",
+  "weights_sha256_ir": "26145d693fae4ca629b36e6f3023cc4782b3865ee293cf975f2c871df68b6a25"
+ }
+}

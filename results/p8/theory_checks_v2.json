@@ -1,0 +1,53 @@
+{
+ "seed": 42,
+ "all_passed": true,
+ "n_checks": 4,
+ "checks": [
+  {
+   "name": "V2-A: miss_P = 1 − T a r̄_T (T a ≤ 1, any dependence)",
+   "section": "v2 Prop. A",
+   "n": 1000000,
+   "max_z": 1.060352873314977,
+   "max_err": null,
+   "passed": true,
+   "n_comparisons": 5,
+   "n_exceed_3sigma": 0,
+   "expected_exceed_3sigma_if_true": 0.013499,
+   "chi2_sum_z2": 2.199018112208937,
+   "chi2_p": 0.8209777841510308,
+   "n_nonfinite": 0
+  },
+  {
+   "name": "V2-B: Δ ≤ (1−1/R)J(w′r̄_in − Tρ r̄_T) − T c r̄_T (finite R, age profile, dependence)",
+   "section": "v2 Prop. B",
+   "n": 4800000,
+   "max_z": 0.0,
+   "max_err": null,
+   "passed": true,
+   "n_screened": 10,
+   "worst_z_screened_positive": -1.0,
+   "n_comparisons": 60,
+   "n_exceed_3sigma": 0,
+   "expected_exceed_3sigma_if_true": 0.161988,
+   "chi2_sum_z2": 0.0,
+   "chi2_p": 1.0,
+   "n_nonfinite": 0
+  },
+  {
+   "name": "V2-C: R = ∞ and constant r reduce J*_v2 to the v1 J* = Tc/(w′ − Tρ)",
+   "section": "v2 Cor.",
+   "n": 1089,
+   "max_z": null,
+   "max_err": 5.329070518200751e-15,
+   "passed": true
+  },
+  {
+   "name": "V2-D: chain model with κ ≡ 1 and r(a) ≡ r reduces to Lemma 1",
+   "section": "v2 Prop. C",
+   "n": 120,
+   "max_z": null,
+   "max_err": 1.1102230246251565e-16,
+   "passed": true
+  }
+ ]
+}

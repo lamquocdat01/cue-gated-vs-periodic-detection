@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or the pre-registrations, please cite the paper and this repository."
+title: "cue-gated-vs-periodic-detection: code, pre-registrations and results for 'When Is Periodic Detection Enough? Two Pre-Registered Tests of Cue-Gated Detection on Edge Aerial Video'"
+type: software
+authors:
+  - family-names: "Lam Quoc"
+    given-names: "Dat"
+    affiliation: "FPT School of Business and Technology (FSB) – FPT University, Ho Chi Minh City, Vietnam"
+    orcid: "https://orcid.org/0009-0004-5432-9343"
+repository-code: "https://github.com/lamquocdat01/cue-gated-vs-periodic-detection"
+version: "1.0.1"
+date-released: "2026-12-20"
+license: MIT
+keywords:
+  - edge computing
+  - mobile computing
+  - frame skipping
+  - pre-registered evaluation
+  - unmanned aerial vehicles
+  - video object detection
+preferred-citation:
+  type: article
+  title: "When Is Periodic Detection Enough? Two Pre-Registered Tests of Cue-Gated Detection on Edge Aerial Video"
+  authors:
+    - family-names: "Lam Quoc"
+      given-names: "Dat"
+      orcid: "https://orcid.org/0009-0004-5432-9343"
+  notes: "Manuscript, December 2026."
+  year: 2026

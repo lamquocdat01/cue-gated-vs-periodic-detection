@@ -1,0 +1,15 @@
+{
+ "label": "post hoc sensitivity, not pre-registered",
+ "n_images": 400,
+ "decode_ms_median_runs": [
+  25.243249983759597,
+  15.531399985775352,
+  15.290750015992671
+ ],
+ "decode_ms_median": 15.531399985775352,
+ "bench_det_ms": 70.23820000176784,
+ "dump_det_ms_median": 109.69640000257641,
+ "note": "p2_dump.dump_images passes the file path to predict(), so the dump time includes JPEG read+decode; the bench times predict() on images decoded beforehand (bench json 'timing'). Measured now on the same laptop.",
+ "gap_ms": 39.458200000808574,
+ "gap_explained_share": 0.3936165356112819
+}
